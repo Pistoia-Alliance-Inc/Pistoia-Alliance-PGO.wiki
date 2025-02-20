@@ -1,0 +1,32 @@
+ **Concept** |	**Complexity(0%= clear, 100%= complex)** |	**Alignment meeting should include** | Status|
+| ---------- | ------------ | -----------|--|
+|[Subject-Person](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Subject%E2%80%90Person) |	0%	| Steering group experts|  <ol><li>input table: done</li><li>PGO SteerCo comments: pending</li><li>Alignment call: pending</li><li>LinkML coding : pending</li></ol>|
+|[Protein](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-protein)	|0%	|Steering group experts| Expert proposal 2024-08-01 and 2024-08-15 / input table to re-format |
+|[Gene](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Gene)		|0% 	|Steering group experts| Expert proposal 2024-08-29 notes to complete/ authoritative resource of an instance of the concept |
+[[Vocabulary]]	|0%	|Steering group | may be omitted from V1 cf. 2024-09 Copenhagen workshop |
+|[Clinical study](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Clinical-Study) 	|8%	|Steering group experts| Expert proposal 2024-07-03 - / input table to re-format input from Clin Ops ontology to address |
+|[Unit (of Measurement)](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Unit-(of-Measurement))	|11%	|Steering group experts|  Expert proposal 2024-10-24 |
+|[Disease](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Disease)	|17%	|Steering group experts| Alignment meeting 2024-12-04 / / input table to re-format /to complete  |
+|[Cell](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Cell)	|17%	|Steering group experts| Discussion 2024-11-21 / / input table to re-format/ documentation of the recommendation to complete / authoritative resource of an instance of the concept  |
+|[Cell Line](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Cell-Line)	|17%	|Steering group experts| to discuss / / input table to re-format/ 2024-11-21 recommended to pause until other concepts are defined |
+|[Species](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Species)	|17%	|Steering group experts| Expert proposal 2024-08-29 2024-09-11 / / input table to re-format|
+|[[Project]]	|17%	|Steering + additional experts|may be omitted from V1 cf. 2024-09 Copenhagen workshop |
+|[Site](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Site)	|25%	|Steering + additional experts| Received expert input / alignment discussion 2025-01-30 / recommendaiton for "Site" and recommendation to add at least an additional concept for "clinical-study-site"   |
+|[[Program]]	|25%	|Steering + additional experts| may be omitted from V1 cf. 2024-09 Copenhagen workshop |
+|[Device = Device/ Instrument/ Equipment (draft)](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-device)|28%	|Steering + additional experts| / input table done/ / corrected / open for expert input and alignment discussion|
+|[Drug](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-drug)	|39%	|Steering + additional experts|  / input table done/ open for expert input and alignment discussion|
+|[BioSpecimen](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-BioSpecimen)	|42%	|Steering + additional experts|  / input table done/ open for expert input and alignment discussion |
+|[Substance](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Substance)	|50%	|Steering + additional experts|  /input table done/ open for expert input and alignment discussion |
+|[Molecular Target](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Molecular-Target)	|50%	|Steering + additional experts|  / input table done/ open for expert input and alignment discussion |
+|[Target](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Molecular-Target)	|67%	|Steering + broader group of experts|  / input table done/ open for expert input and alignment discussion |
+|[Compound](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Compound)	|50%	|Steering + additional experts|  / input table done/ open for expert input and alignment discussion |
+|[Indication](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Indication)	|50%	|Steering + additional experts| Expert proposal 2024-09-11 |  / input table done/ open for expert input and alignment discussion |
+|[Assay/BioAssay](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Assay%E2%80%90Bioassay)	|58%	|Steering + broader group of experts|  / input table done/ open for expert input and alignment discussion |
+|[Assay Method / Assay Technology/ Lab Tests](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Assay%E2%80%90Method)	|75%	|Steering + broader group of experts| / input table done/ open for expert input and alignment discussion |
+|[Biomarker](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Biomarker)	|67%	|Steering + broader group of experts|  / input table done/ open for expert input and alignment discussion|
+|[Product](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-concept:-Product)	|75%	|Steering + broader group of experts| / check additional partner input/ input table done/ open for expert input and alignment discussion |
+
+**Note:**  
+* relative complexity score: 0% = all respondents agree it's clear to 100%= all respondents agree it's complex.
+Each survey respondent provided a score of either clear = 1, complicated = 2, or complex =3 to each one of the concepts. 
+The relative score is calculated as: [(Sum of score) - (maximum of "Clear" score)] /  [(maximum of "Complex" score)-(maximum of "Clear" score)]

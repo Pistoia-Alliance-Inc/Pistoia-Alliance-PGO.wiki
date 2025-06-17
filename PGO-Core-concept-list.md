@@ -1,3 +1,5 @@
+List of core-concepts originally proposed and considered in Phase 1 of the project, April 2024 to June 2025.
+ 
 | **Concept** |	**Complexity(0%= clear, 100%= complex)** |
 | ---------- | ------------ |	
 |[Subject-Person](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/Core-Concept:-Subject%E2%80%90Person) |	0%

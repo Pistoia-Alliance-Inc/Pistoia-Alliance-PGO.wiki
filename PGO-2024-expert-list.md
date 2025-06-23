@@ -41,7 +41,7 @@ Thomas Liener| Roche / Independent| Working group Expert| | liener.tom@gmail.com
 Marius Michaelis| Bayer| Working group Expert| | marius.michaelis@bayer.com| 
 Midori Harris| AstraZeneca| Working group Expert| | midori.harris@astrazeneca.com| 
 Nadejda Lupolova| AstraZeneca| Working group Expert| | nadejda.lupolova1@astrazeneca.com| 
-Onyekachi Onwudike| AstraZeneca| Working group Expert| | onyekachi.onwudike@astrazeneca.com| 
+Onye O’Jumbo| AstraZeneca| Working group Expert| | onyekachi.onwudike@astrazeneca.com| 
 Pablo  Porras Millan| AstraZeneca| Working group Expert| | pablo.porrasmillan@astrazeneca.com| 
 Ramona Britto| AstraZeneca| Working group Expert| | ramona.britto@astrazeneca.com| 
 Reiko Nakashima| Pfizer| Working group Expert| | reiko.nakashima@pfizer.com| 

@@ -132,4 +132,4 @@ s10 --> |approve additional core-concepts to be defined| a3
 
  ```
 
-[PGO Expert group](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/PGO-2024-expert-list)
+

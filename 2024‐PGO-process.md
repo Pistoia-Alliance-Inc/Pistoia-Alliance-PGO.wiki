@@ -46,7 +46,7 @@ The creation of a "Pharma general ontology" (PGO) was proposed in 2023 as the fo
 Experts from various companies participating in the project were consulted and tasked to provide a list of their “top 40 concepts” in the pharmaceutical industry. (The companies included: AstraZeneca, Bayer, Bristol Myers Squibb, Elsevier, Elucidata, Iqvia, Merck KgaA, Nagarro, Novartis, Novo Nordisk, Pfizer , Roche and Semantic Arts). <br/>
 
 After several iterations, a set of “core concepts,” primarily within the R&D domain, was identified. 
-This list served as the starting point for the PGO 2024 project.
+This list served as the starting point for the PGO 2024 project: [2024-PGO-initial-list](https://github.com/PistoiaAlliance/Pistoia-Alliance-PGO/wiki/2024-PGO-Core-concept-list)
 
 ## Core concept identification
 In this phase each core concept is assigned a temporary label, for example "cell".

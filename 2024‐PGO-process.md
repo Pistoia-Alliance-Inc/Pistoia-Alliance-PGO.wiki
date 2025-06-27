@@ -5,9 +5,9 @@
 * The preferred core concepts are identified by experts based on their practice.<br/>
 * If at all possible PGO will avoid minting new definitions and refer instead to existing authoritative ones.  <br/>
 * Each definition must have a unique resource identifier.   <br/>
-* While expert consensus is used as much as possible in order to support a wide adoption of the PGO controlled vocabulary, the PO steering group has decision power on a majority vote-basis.   <br/>
-* The steering group can welcome new members any time (see: [PGO stakeholders and governance](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/1-PGO-2024-Stakeholders-and-Governance)).  <br/>
-* The expert group can be expanded or updated as needed any time (see: [PGO stakeholders and governance](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/1-PGO-2024-Stakeholders-and-Governance)).  <br/>
+* While expert consensus is used as much as possible in order to support a wide adoption of the PGO controlled vocabulary, the PGO steering group has decision power on a majority vote-basis.   <br/>
+* The steering group can welcome new members any time.  <br/>
+* The expert group can be expanded or updated as needed any time .  <br/>
 
 # PGO 2024 Process flow
 
@@ -79,7 +79,7 @@ Once an expert recommendation has been provided the PGO steering committee may a
 ## Coding in LinkML and output.
 [LinkML](https://linkml.io/) was chose by the steering group as the means to code the PGO controlled vocabulary in 2024. 
 Once a given core concept label, definition, URI etc. are approved by the steering group the core concept is coded in LinkML (link to be created). The LinkML code is also stored in [PGO Github private repository](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology).
-Output files in different formats, for example OWL, can be generated from the LinkML and disseminated for example via the [Pharma General Ontology webpage](https://www.pistoiaalliance.org/project/pharma-general-ontology/). 
+Output files in different formats, for example OWL, can be generated from the LinkML and disseminated for example via the [Pharma General Ontology webpage](https://www.pistoiaalliance.org/project/pharma-general-ontology/) and the [Pharma General Ontology Public GitHub Repository] https://github.com/PistoiaAlliance/Pistoia-Alliance-PGO. 
 
 <!-- PGO flow 2024-2025 = Phase 1 -->
 ```mermaid 
@@ -132,4 +132,4 @@ s10 --> |approve additional core-concepts to be defined| a3
 
  ```
 
-
+[PGO Expert group](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/PGO-2024-expert-list)

@@ -21,6 +21,9 @@
 - [Decision from the PGO steering committee](#decision-from-the-pgo-steering-committee)
 - [Coding in LinkML and output.](#coding-in-linkml-and-output)
 
+# Simplified PGO phase 1 flow
+
+```mermaid 
  graph TD; 
 
 a1(Create PGO core concept list - R&ED scope in phase 1)
@@ -30,6 +33,8 @@ a4(Approve definitions )
 a5(Disseminate recommendations for approved core concepts)
 
 a1 --> a2 --> a3 --> a4 --> a5
+
+```
 
 
 

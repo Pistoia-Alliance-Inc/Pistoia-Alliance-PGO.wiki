@@ -21,7 +21,16 @@
 - [Decision from the PGO steering committee](#decision-from-the-pgo-steering-committee)
 - [Coding in LinkML and output.](#coding-in-linkml-and-output)
 
-[[https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/blob/main/illustrations/PGO-flow.jpg]]
+ graph TD; 
+
+a1(Create PGO core concept list - R&ED scope in phase 1)
+a2(Identify definitions and vocabularies for each concept. )
+a3(Discuss and recommend definitions. If required: recommend additional core concepts to be added to list)
+a4(Approve definitions )
+a5(Disseminate recommendations for approved core concepts)
+
+a1 --> a2 --> a3 --> a4 --> a5
+
 
 
 

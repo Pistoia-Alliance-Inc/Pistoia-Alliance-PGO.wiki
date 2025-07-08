@@ -2,7 +2,7 @@
 
 |Name | Organisation | Role | Comment | Email
 | -- | -- | -- | -- | -- |
- Ben Gardner| AstraZeneca|  Steering group member| main contact| ben.gardner@astrazeneca.com| 
+Ben Gardner| AstraZeneca|  Steering group member| main contact| ben.gardner@astrazeneca.com| 
 Philippe Rocca-Serra| AstraZeneca|  Steering group member| alternative contact| philippe.rocca-serra@astrazeneca.com| 
 Elena Businaro| Chiesi|  Steering group member| alternative contact| e.businaro@chiesi.com| 
 Riccardo Mariani| Chiesi|  Steering group member| main contact| r.mariani@chiesi.com| 
@@ -15,11 +15,10 @@ Joshua Daniel Valdez| Novo Nordisk|  Steering group member| main contact| JDNV@n
 Birgit Meldal| Pfizer|  Steering group member| main contact| birgit.meldal@pfizer.com| 
 Gentiana Spahiu Pina | Pfizer|  Steering group member| alternative contact| gentiana.spahiupina@pfizer.com| 
 Martin Romacker| Roche|  Steering group member| main contact| martin.romacker@roche.com| 
-David Prior| Pistoia Alliance| IT expert| | David.Prior@pistoiaalliance.org| 
 Asiyah Yu Lin| Pistoia Alliance| Ontology Expert| | asiyah.yulin@pistoiaalliance.org| 
+Giovanni Nisato| Pistoia Alliance| PGO project manager| | Giovanni.Nisato@pistoiaalliance.org| 
 Aditya Tyagi| Pistoia Alliance| Project Manager| IDMP-O Clin Ops Ontology| aditya.tyagi@pistoiaalliance.org| 
 Birthe Nielsen| Pistoia Alliance| Project Manager| CMC process Ontology| birthe.nielsen@pistoiaalliance.org| 
-Giovanni Nisato| Pistoia Alliance| Project Manager| | Giovanni.Nisato@pistoiaalliance.org| 
 Veronique Newton| Pistoia Alliance| Project Manager| In vitro pharmacology| veronique.francois@pistoiaalliance.org| 
 Vladimir Makarov| Pistoia Alliance| Project Manager| Data FAIRy| vladimir.makarov@pistoiaalliance.org | 
 Alex Holmes| AstraZeneca| Working group Expert| | alex.holmes1@astrazeneca.com| 
@@ -52,20 +51,6 @@ Thomas Liener| Roche / Independent| Working group Expert| | liener.tom@gmail.com
 Jane Lomax| Scibite| Working group Expert| | jane@scibite.com| 
 Steve Penn| Takeda| Working group Expert| | steven.penn@takeda.com| 
 Elisa Kendall| Thematix| Working group Expert| | ekendall@thematix.com| 
-| | | | | 
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

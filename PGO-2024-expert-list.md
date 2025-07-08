@@ -2,7 +2,7 @@
 
 |Name | Organisation | Role | Comment | Email
 -- | -- | -- | -- | -- |
- Ben Gardner| AZ|  Steering group member| main contact| ben.gardner@astrazeneca.com| 
+ Ben Gardner| Astrazeneca|  Steering group member| main contact| ben.gardner@astrazeneca.com| 
 Birgit Meldal| Pfizer|  Steering group member| main contact| birgit.meldal@pfizer.com| 
 Darko Hric| Novo Nordisk|  Steering group member| alternative contact| DRHC@novonordisk.com| 
 Elena Businaro| Chiesi|  Steering group member| alternative contact| e.businaro@chiesi.com| 

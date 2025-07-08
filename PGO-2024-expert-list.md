@@ -4,8 +4,8 @@
 | -- | -- | -- | -- | -- |
 Ben Gardner| AstraZeneca|  Steering group member| main contact| ben.gardner@astrazeneca.com| 
 Philippe Rocca-Serra| AstraZeneca|  Steering group member| alternative contact| philippe.rocca-serra@astrazeneca.com| 
-Elena Businaro| Chiesi|  Steering group member| alternative contact| e.businaro@chiesi.com| 
-Riccardo Mariani| Chiesi|  Steering group member| main contact| r.mariani@chiesi.com| 
+Elena Businaro| Chiesi Group|  Steering group member| alternative contact| e.businaro@chiesi.com| 
+Riccardo Mariani| Chiesi Group|  Steering group member| main contact| r.mariani@chiesi.com| 
 Peter Kibby| GSK|  Steering group member| alternative contact| peter.x.kibby@gsk.com| 
 Peter McQuilton| GSK|  Steering group member| main contact| peter.x.mcquilton@gsk.com| 
 Erwin Weiler| Merck KgaA|  Steering group member| alternative contact| erwin.weiler@external.merckgroup.com| 

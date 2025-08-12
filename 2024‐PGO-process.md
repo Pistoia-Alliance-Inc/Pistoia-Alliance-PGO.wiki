@@ -4,7 +4,7 @@
 * The first domain in focus is research and early development (R & ED). NB: At the moment there is no formal definition of the pharmaceutical domains. <br/>
 * The preferred core concepts are identified by experts based on their practice.<br/>
 * If at all possible PGO will avoid minting new definitions and refer instead to existing authoritative ones.  <br/>
-* Each definition must have a unique resource identifier.   <br/>
+* Each definition must have a (unique) resolvable resource identifier.   <br/>
 * While expert consensus is used as much as possible in order to support a wide adoption of the PGO controlled vocabulary, the PGO steering group has decision power on a majority vote-basis.   <br/>
 * The steering group can welcome new members any time.  <br/>
 * The expert group can be expanded or updated as needed any time .  <br/>

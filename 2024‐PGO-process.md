@@ -46,12 +46,12 @@ The creation of a "Pharma general ontology" (PGO) was proposed in 2023 as the fo
 Experts from various companies participating in the project were consulted and tasked to provide a list of their “top 40 concepts” in the pharmaceutical industry. (The companies included: AstraZeneca, Bayer, Bristol Myers Squibb, Elsevier, Elucidata, Iqvia, Merck KgaA, Nagarro, Novartis, Novo Nordisk, Pfizer , Roche and Semantic Arts). <br/>
 
 After several iterations, a set of “core concepts,” primarily within the R&D domain, was identified. 
-This list served as the starting point for the PGO 2024 project: [2024-PGO-initial-list](https://github.com/PistoiaAlliance/Pistoia-Alliance-PGO/wiki/2024-PGO-Core-concept-list)
+This list served as the starting point for the PGO 2024 project: [2024-PGO-initial-list](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/development/PGOv1.0-core-concepts/Original-PGO-term-list-from-the-FAIR-2023-project.md)
 
 ## Core concept identification
 In this phase each core concept is assigned a temporary label, for example "cell".
 The label may be changed at a later stage for example, based on an expert recommendation. <br/>
-The initial list of Core Concept (more precisely their initial labels) was provided by the FAIR implementation project in 2023. See: [Initial Core concept list](#Initial_core_concepts)
+The initial list of Core Concept (more precisely their initial labels) was provided by the FAIR implementation project in 2023. See: [Initial Core concept list](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/development/PGOv1.0-core-concepts/Original-PGO-term-list-from-the-FAIR-2023-project.md)
 
 ## Preliminary definition gathering from the sponsor experts
 For each label the experts of the sponsor group provide one or more preferred definitions, including a definition text and publicly accessible URI.Initially this list was collected on an Excel sheet. The list of experts can be found in [PGO experts](https://github.com/PistoiaAlliance/Pistoia-Alliance-Pharma-General-Ontology/wiki/PGO-2024-expert-list).
